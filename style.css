@@ -1,0 +1,21 @@
+@font-face{font-family:'Chango';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/chango-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Cabin';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/cabin-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Cabin';font-weight:600;font-style:normal;font-display:swap;src:url(fonts/cabin-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Cabin';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/cabin-latin-700-normal.woff2) format('woff2')}
+*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}body{margin:0;min-height:100vh;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}h1,h2,h3,h4,p,ul,ol,figure,dl,dd,fieldset{margin:0;padding:0}ul,ol{list-style:none}fieldset{border:0;min-width:0}img,svg,canvas{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}button:disabled{cursor:not-allowed;opacity:.45}a{color:inherit}:focus-visible{outline:3px solid var(--focus,currentColor);outline-offset:2px}[hidden]{display:none!important}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,80px);background:var(--toast-bg,#1d1d1d);color:var(--toast-fg,#fff);padding:12px 20px;border-radius:var(--toast-r,6px);transition:transform .25s,opacity .25s;opacity:0;z-index:99;pointer-events:none;max-width:90vw}#toast.on{transform:translate(-50%,0);opacity:1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+:root{--red:#d9381e;--cr:#ffe9b8;--br:#3b1a0e;--pea:#7fa650;--focus:#3b1a0e;--toast-bg:#3b1a0e}
+body{font:17px/1.4 Cabin,sans-serif;background:var(--cr);color:var(--br)}
+.hero{background:var(--red);color:var(--cr);padding:clamp(20px,4vw,48px);display:grid;grid-template-columns:1fr auto;gap:20px 40px;align-items:end;border-bottom:16px solid;border-image:repeating-linear-gradient(90deg,var(--cr) 0 24px,var(--red) 24px 48px) 16}
+h1{font:400 clamp(40px,8.4vw,118px)/.9 Chango}.when{display:grid;gap:4px;font-weight:700;font-size:20px}.when input{font:400 40px Chango;background:var(--cr);color:var(--br);border:0;border-radius:18px;padding:8px 16px;max-width:100%}
+.next{background:var(--br);color:var(--cr);padding:20px clamp(16px,4vw,48px);display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between}.next strong{font-size:clamp(22px,3vw,34px);line-height:1.1}.next span{font:400 34px Chango;color:#ffb02e}
+.pill{background:var(--cr);color:var(--br);font-weight:700;border-radius:40px;padding:12px 22px}.pill.on{background:#ffb02e}
+main{padding:clamp(20px,4vw,48px)}h2{font:400 30px/1 Chango;margin-bottom:18px}
+.chart{overflow-x:auto;margin-bottom:44px}#gt{min-width:760px;width:100%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+#ds li{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:10px 0;border-bottom:3px dotted #d8b777}#ds input[type=checkbox]{width:24px;height:24px;accent-color:var(--red)}#ds small{display:block;font-size:15px;opacity:.8}#ds input[type=number]{width:74px;padding:6px;border:2px solid var(--br);border-radius:10px;background:#fff8e6}
+#steps li{display:grid;grid-template-columns:92px 1fr;gap:14px;padding:9px 0}#steps li.past{opacity:.4;text-decoration:line-through}#steps b{font:400 19px Chango;color:var(--red)}
+.warn{background:#ffb02e;padding:12px 18px;border-radius:14px;font-weight:600;margin-bottom:20px}
+form{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:8px;margin-top:16px}form input{padding:10px;border:2px solid var(--br);border-radius:10px;background:#fff8e6;width:100%;min-width:0}
+@media(max-width:820px){.hero,.two{grid-template-columns:1fr}form{grid-template-columns:1fr 1fr}}

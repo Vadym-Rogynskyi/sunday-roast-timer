@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sunday Roast Timer</title>
+<meta name="description" content="Tell it when dinner is. It works backwards through every dish so the potatoes, the bird and the gravy land together.">
+<meta property="og:title" content="Sunday Roast Timer">
+<meta property="og:description" content="Tell it when dinner is. It works backwards through every dish so the potatoes, the bird and the gravy land together.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/sunday-roast-timer/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/sunday-roast-timer/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#D9381E">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="hero"><h1>Sunday Roast Timer</h1><label class="when">Dinner is at<input type="time" id="t" value="17:30"></label></section>
+<section class="next" aria-live="polite"><div><strong id="nx"></strong><div id="nx2"></div></div><span id="cd"></span><button class="pill" id="live">Start kitchen mode</button></section>
+<main><div id="w"></div><h2>The plan</h2><div class="chart"><svg id="gt" role="img" aria-label="Timeline of every dish"></svg></div><div class="two"><section><h2>What's cooking</h2><ul id="ds"></ul><form id="f"><input name="n" placeholder="Another dish" required aria-label="Dish"><input name="m" type="number" min="1" max="600" placeholder="Minutes" required aria-label="Minutes cooking"><input name="o" type="number" min="0" max="550" placeholder="Oven °F" aria-label="Oven temperature"><button class="pill" style="background:var(--red);color:var(--cr)">Add</button></form></section><section><h2>Step by step</h2><ol id="steps"></ol></section></div></main>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
